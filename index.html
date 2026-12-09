@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="th">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CCMS</title></head>
+<body style="margin:0;font-family:system-ui;background:#202a36;color:white;text-align:center">
+<h1>CCMS</h1><p>ระบบบริหารจัดการงานรับเหมาก่อสร้าง</p>
+<a id="launch" style="color:#f5b52d">เข้าสู่ระบบ</a>
+<script>
+const WEB_APP_URL = '';
+const link = document.getElementById('launch');
+if (WEB_APP_URL) {
+  link.href = WEB_APP_URL;
+} else {
+  link.textContent = 'กรุณากำหนด WEB_APP_URL ในไฟล์ index.html';
+}
+</script>
+</body></html>
